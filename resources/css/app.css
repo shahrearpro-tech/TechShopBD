@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+    html {
+        font-size: 87.5%;
+        /* Scales all rem-based sizes down to 14px base */
+    }
+
+    body {
+        overflow-x: hidden;
+        /* Prevents horizontal scroll from causing layout breaks */
+    }
+}
